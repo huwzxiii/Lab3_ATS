@@ -1,0 +1,5 @@
+{
+  "cucumber.features": ["WebApiTests/Features/**/*.feature"],
+  "cucumber.glue": ["WebApiTests/StepDefinitions/**/*.cs"],
+  "files.exclude": { "**/bin": true, "**/obj": true, "**/*.feature.cs": true }
+}
