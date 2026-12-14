@@ -2,7 +2,7 @@
 
 ## Перед парою (один раз)
 1. Перевір, що є інтернет: тести ходять на справжні сервіси `restful-booker.herokuapp.com` і `dog.ceo`.
-2. Відкрий проєкт: `code ~/Desktop/lab-2-x/Lab3_ATS`.
+2. Відкрий проєкт: `code ~/Desktop/Lab3_ATS`.
 3. Один раз прожени тести (`dotnet test`). Перший запуск качає NuGet-пакети, тож на парі він піде швидше.
 4. Встанови шрифт терміналу VS Code побільше (Cmd + `+`), щоб було видно з відстані.
 
@@ -24,6 +24,8 @@
 ```bash
 dotnet test --logger "console;verbosity=normal"
 ```
+Щоб показати один сценарій, у Run Task є готові задачі **Test: Create**, **Test: PATCH**, **Test: Delete**, **Test: Dog API** і **Build**.
+
 Прокрути вивід до сценарію Delete: видно `DELETE /booking/388 → 201`, а потім `GET /booking/388 → 404`, тобто запис справді видалено. Внизу: `Total tests: 23, Passed: 23`.
 
 ### 4. Доказ, що тести справжні (за бажанням, 30 с)

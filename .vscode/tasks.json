@@ -7,6 +7,37 @@
       "command": "dotnet test --logger \"console;verbosity=normal\"",
       "group": { "kind": "test", "isDefault": true },
       "problemMatcher": []
+    },
+    {
+      "label": "Build",
+      "type": "shell",
+      "command": "dotnet build --no-incremental",
+      "group": "build",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test: Create",
+      "type": "shell",
+      "command": "dotnet test --no-build --filter \"Name=CreateANewBookingCreate\" --logger \"console;verbosity=normal\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test: PATCH",
+      "type": "shell",
+      "command": "dotnet test --no-build --filter \"Name~PartiallyUpdate\" --logger \"console;verbosity=normal\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test: Delete",
+      "type": "shell",
+      "command": "dotnet test --no-build --filter \"Name=DeleteABookingDelete\" --logger \"console;verbosity=normal\"",
+      "problemMatcher": []
+    },
+    {
+      "label": "Test: Dog API",
+      "type": "shell",
+      "command": "dotnet test --no-build --filter \"Name=RequestANon_ExistingBreed|Name=GetListOfAllBreeds\" --logger \"console;verbosity=normal\"",
+      "problemMatcher": []
     }
   ]
 }
